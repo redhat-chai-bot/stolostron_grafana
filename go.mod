@@ -628,6 +628,7 @@ require (
 )
 
 require (
+	github.com/dlclark/regexp2 v1.12.0 // indirect
 	github.com/gomodule/redigo v1.8.9 // indirect
 	github.com/google/gnostic v0.7.1 // indirect
 	github.com/kamstrup/intmap v0.5.1 // indirect
