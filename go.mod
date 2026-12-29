@@ -691,6 +691,7 @@ require (
 require (
 	github.com/nxadm/tail v1.4.8 // indirect
 	github.com/sony/gobreaker/v2 v2.3.0 // indirect
+	golang.org/x/image v0.43.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	k8s.io/kms v0.35.0 // indirect
 	modernc.org/libc v1.70.0 // indirect
